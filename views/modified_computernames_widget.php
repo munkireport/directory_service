@@ -1,21 +1,14 @@
 <div class="col-lg-4 col-md-6">
-
 	<div class="card" id="modified-computernames-widget">
-
 		<div id="modified-computer-names" class="card-header" data-container="body" data-i18n="[title]directory_service.modified_computernames_tooltip">
-
 			<div class="panel-title"><i class="fa fa-code-fork"></i>
 			    <span data-i18n="directory_service.modified_computernames_title"></span> 
 			    <span class="counter badge"></span>
 			    <a href="/show/listing/reportdata/clients" class="pull-right"><i class="fa fa-list"></i></a>
 			</div>
-
 		</div>
-
 		<div class="list-group scroll-box"></div>
-
 	</div><!-- /panel -->
-
 </div><!-- /col -->
 
 <script>
@@ -32,7 +25,7 @@ $(document).on('appUpdate', function(e, lang) {
 			$.each(data, function(i,d){
 				var url = appUrl+'/clients/detail/'+d.serial_number+'#tab_directory-tab';
 
-				box.append('<a href="'+url+'" class="list-group-item">'+d.computer_name+' != '+d.computeraccount.replace(/\$/, '')+'</a>');
+				box.append('<a href="'+url+'" class="list-group-item list-group-item-action">'+d.computer_name+' != '+d.computeraccount.replace(/\$/, '')+'</a>');
 			});
 		}
 		else{

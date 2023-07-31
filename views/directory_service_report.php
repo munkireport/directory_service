@@ -4,18 +4,12 @@
 	)
 )); ?>
 
-<div class="container">
-
-  <div class="row">
-
-	<?php $widget->view($this, 'duplicated_computernames'); ?>
-
-	<?php $widget->view($this, 'modified_computernames'); ?>
-
-    <?php $widget->view($this, 'bound_to_ds'); ?>
-
+<div class="container-fluid">
+  <div class="row pt-4">
+		<?php $widget->view($this, 'duplicated_computernames'); ?>
+		<?php $widget->view($this, 'modified_computernames'); ?>
+		<?php $widget->view($this, 'bound_to_ds'); ?>
   </div> <!-- /row -->
-
 </div>  <!-- /container -->
 
 <script src="<?php echo conf('subdirectory'); ?>assets/js/munkireport.autoupdate.js"></script>
