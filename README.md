@@ -3,7 +3,9 @@ Directory Service module
 
 Collects the name of first domain listed in `dscl`, AD comments for the machine record and AD plugin options from `dsconfigad -show`
 
-The table 'directoryservice' stores the following:
+## Table Schema
+
+The table `directoryservice` stores the following:
 
 * which_directory_service (string) Name of the first listed active plugin
 * directory_service_comments (string) Comments, if any, stored on the Active directory server   

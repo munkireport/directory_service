@@ -18,7 +18,7 @@
   "directory_service": "Directory Service",
   "forcehomeinstartup": "Homeverzeichnis auf Startup Disk",
   "generatekerberosauth": "Kerberos Authority generieren ",
-  "info": "Gesamt seit diese Daten gesammelt werden",
+  "info": "Rot = nicht an Verzeichnis gebunden; Grün = gebunden. Zeigt Macs ohne zentrale Auth.",
   "mappinggroupgidtoattr": "Group GUID an Attribut mappen",
   "mappings": "Erweiterte Optionen - Mappings",
   "mappinguidtoattribute": "UID an Attribut mappen",

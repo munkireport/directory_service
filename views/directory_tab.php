@@ -1,4 +1,4 @@
-	<h2 data-i18n="directory_service.clienttabtitle"></h2>
+<h2><span data-i18n="directory_service.clienttabtitle"></span></h2>
 
 	<div id="directoryservice-msg" data-i18n="listing.loading" class="col-lg-12 text-center"></div>
 

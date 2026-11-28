@@ -1,0 +1,18 @@
+i18n_title: directory_service.title
+js_link: module/directory_service/js/directory_service
+table:
+  - column: machine.computer_name
+    i18n_header: listing.computername
+    formatter: clientDetail
+    tab_link: directory-tab
+  - column: reportdata.serial_number
+    i18n_header: serial
+  - {i18n_header: username, column: reportdata.long_username}
+  - {i18n_header: directory_service.directory_service, column: directoryservice.which_directory_service}
+  - {i18n_header: directory_service.ad_domain, column: directoryservice.addomain}
+  - {i18n_header: directory_service.computeraccount, column: directoryservice.computeraccount}
+  - {i18n_header: directory_service.ad_comments, column: directoryservice.directory_service_comments}
+  - {i18n_header: directory_service.mobileaccount, column: directoryservice.createmobileaccount, formatter: formatDirectoryYesNo}
+  - {i18n_header: directory_service.networkprotocol, column: directoryservice.networkprotocoltobeused}
+  - {i18n_header: directory_service.admin_groups, column: directoryservice.allowedadmingroups}
+  - {i18n_header: directory_service.bound, column: directoryservice.bound}
