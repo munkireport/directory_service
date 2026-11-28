@@ -1,6 +1,7 @@
 <?php
 
 return array(
+    'icon' => 'fa-building-user',
     'client_tabs' => array(
         'directory-tab' => array('view' => 'directory_tab', 'i18n' => 'directory_service.title'),
     ),

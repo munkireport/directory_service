@@ -18,7 +18,7 @@
     "directory_service": "Directory Service",
     "forcehomeinstartup": "Forcer l'utilisation du disque de démarrage pour le dosssier de départ",
     "generatekerberosauth": "Generarer l'autorité Kerberos",
-    "info": "Totaux depuis la collecte de ces données",
+    "info": "Rouge = non lié à un annuaire ; vert = lié. Repère les Macs sans auth centralisée.",
     "mappinggroupgidtoattr": "Mappage du GID de groupe à attribuer",
     "mappings": "Options avancées - Mappages",
     "mappinguidtoattribute": "Mappage UID à attribuer",
