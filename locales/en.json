@@ -18,7 +18,7 @@
     "directory_service": "Directory Service",
     "forcehomeinstartup": "Force Home to Startup Disk",
     "generatekerberosauth": "Generate Kerberos Authority",
-    "info": "Totals since this data is being collected",
+    "info": "Red = not bound to a directory; green = bound. Helps spot Macs without centralized auth.",
     "mappinggroupgidtoattr": "Mapping Group GID to Attribute",
     "mappings": "Advanced Options - Mappings",
     "mappinguidtoattribute": "Mapping UID to Attribute",
